@@ -1,5 +1,3 @@
-# Probabilities
-
 ## Probability Table
 A fish's **weight** will be what is written in the code and the **probability** is the calculated percentage
 
