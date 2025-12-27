@@ -80,6 +80,8 @@ A fish's **weight** will be what is written in the code and the **probability** 
 
 \* All `fish_with_a_cool_cloth` are the same item and have a "sub-probability"
 
+All probabilities above are rounded to the second significant figure (typically the hundredths place)
+
 ## Tag: `fish_with_a_cool_cloth`
 | Fish Name | Chance Range | "Sub-Probability" (%) |
 | :---:     | :---:        | :---:       |
@@ -87,3 +89,30 @@ A fish's **weight** will be what is written in the code and the **probability** 
 | Fish with a Cool Hat | 40 - 66 | 25 |
 | Fish with a Cool Pair of Pants | 65 - 86 | 20 |
 | Fish with a Cool Shirt | 85 - 101 | 15 |
+
+
+# Rarity Titles
+
+Below are the four base titles. They don't do much on their own, but they are the basis of getting the other following titles: **Average Cod Average Cod**, **Long One! Long One!**, **Delicious Delicious**, **SWIMMING SWIMMING**, **Unlucky**, **Rancid**, **Pristine**, **Just Ruined**, **Dime**, and **Unrecognizable**.
+
+Each of these have special conditions to be collected. For example: "Double Titles", the titles that have their name repeated twice, require the `Weight` and `Cost` of the fish to be the same number.
+
+| Title Group | Conditiion |
+| :-- | :--- |
+| "Double Titles" | `weight` == `cost` |
+| **Unlucky** | `weight` == 0 OR `cost` == 0 |
+| **Rancid** | `weight` == `cost` == 0 |
+| **Pristine** | `rand(1000)` == 1 |
+| **Just Ruined** | `weight` == `cost` == 0 AND from pristine |
+| **Dime** | from "Double Titles" AND from pristine |
+| **Unrecognizable** | from pristine AND `rand(1000)` == 1 |
+
+**Unrecognizable** is a 1 in 1,000,000 rarity with a custom fish to go with it called "Mess Pile" and comes with a custom weight and cost range of `250 - 1000`
+
+## Probability Table
+| Title | Weight | Probability(%) | Fish Weight Range | Fish Cost Range |
+| :--   | :---:  | :---:          | :---:             | :---:           |
+| Average Cod | 150 | 53.58 | 0 - 20 | 0 - 20 |
+| Long One! | 90 | 32.14 | 10 - 40 | 10 - 40 |
+| Delicious | 30 | 10.71 | 20 - 60 | 20 - 60 |
+| SWIMMING | 10 | 3.57 | 30 - 80 | 30 - 80 |
