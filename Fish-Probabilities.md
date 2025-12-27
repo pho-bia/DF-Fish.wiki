@@ -106,7 +106,7 @@ Each of these have special conditions to be collected. For example: "Double Titl
 | **Dime** | from "Double Titles" AND from pristine |
 | **Unrecognizable** | from pristine AND `rand(1000)` == 1 |
 
-**Unrecognizable** is a 1 in 1,000,000 rarity with a custom fish to go with it called "Mess Pile" and comes with a custom weight and cost range of `250 - 1000`
+**Unrecognizable** is a 1 in 1,000,000 rarity, needs to roll 1 in 1000 from pristine and 1 in 1000 again, with a custom fish to go with it called "Mess Pile" and comes with a custom weight and cost range of `250 - 1000`
 
 ## Probability Table
 | Title | Weight | Probability(%) | Fish Weight Range | Fish Cost Range |
