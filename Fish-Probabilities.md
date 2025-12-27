@@ -3,76 +3,77 @@ A fish's **weight** will be what is written in the code and the **probability** 
 
 |Fish Name|fish_tag|Probability (%)|Weight (int)|
 |:--|:--|:---:|:---:|
-|Tropical Fish|tropical_fish|0.115|5000|
-|Pufferfish|pufferfish|0.115|5000|
-|Raw Cod|raw_cod|0.115|5000|
-|Raw Salmon|raw_salmon|0.115|5000|
-|Cooked Cod|cooked_cod|0.057|2500|
-|Cooked Salmon|cooked_salmon|0.057|2500|
-|Salmon Spawn Egg|salmon_spawn_egg|0.019|850|
-|Cod Spawn Egg|cod_spawn_egg|0.019|850|
-|Tropical Fish Spawn Egg|tropical_fish_spawn_egg|0.019|850|
-|Pufferfish Spawn Egg|pufferfish_spawn_egg|0.019|850|
-|Tadpole|tadpole|0.019|850|
-|Silverfish|silverfish|0.019|850|
-|Bucket of Cod|bucket_of_ocd|0.019|850|
-|Fish with a Cool Hat|fish_with_a_cool_cloth|0.008|350|
-|Magic Fish|magic_fish|0|25|
-|Rod Fish|rod_fish|0.008|350|
-|Crawfish|crawfish|0.009|400|
-|Blue Crawfish|blue_crawfish|0.009|400|
-|White Crawfish|white_crawfish|0.009|400|
-|Curse of Craw|curse_of_craw|0.001|50|
-|Flying Fish|flying_fish|0.008|350|
-|Glow Squid|glow_squid|0.019|850|
-|Catfish|catfish|0.006|300|
-|Ocelotfish|ocelotfish|0.006|300|
-|:3 of craw|colon_three_of_craw|0|1|
-|Dolphin|dolphin|0.002|100|
-|Dogfish "shark"|dogfish_shark|0.003|150|
-|Squid|squid|0.01|450|
-|Guardian|guardian|0.004|200|
-|Phantom|phantom|0.008|350|
-|Foxfish|foxfish|0.008|350|
-|Elder Guardian|elder_guardian|0.004|200|
-|Frogfish|frogfish|0.001|50|
-|Parrotfish|parrotfish|0.004|200|
-|Cowfish fish|cowfish_fish|0.006|300|
-|Ghoti|ghoti|0|4|
-|Creeperfish|creeperfish|0.009|400|
-|Creeper|creeper|0.009|400|
-|Ember Tetra|ember_tetra|0.009|400|
-|Gold Fish|gold_fish|0.009|400|
-|Iron Fish|iron_fish|0.009|400|
-|String Fish|string_fish|0.005|250|
-|Stickbug|stickbug|0.001|50|
-|Stickfish|stickfish|0.005|250|
-|Heavy Core|heavy_core|0|5|
-|Heart of the Sea|heart_of_the_sea|0|2|
-|Stonefish|stonefish|0|1|
-|Rabbit's Spine Foot|rabbits_spine_foot|0.005|250|
-|Leech|leech|0.005|250|
-|Glow Worm|glow_worm|0.005|250|
-|Archerfish|archerfish|0.011|500|
-|Bucket of Axolotl|bucket_of_axolotl|0.013|600|
-|Lava Bucket|lava_bucket|0|20|
-|Tiny Fish Bowl|tiny_fish_bowl|0|12|
-|Flint and Steel|flint_and_steel|0|7|
-|Alice into the Looking Glass.|alice_into_the_looking_glass|0|8|
-|Magma Fish|magma_fish|0.001|50|
-|Sea Bass|sea_bass|0|15|
-|Carrotfish|carrotfish|0.002|100|
-|Golden Carrotfish|golden_carrotfish|0.002|100|
-|DiamondFish|diamond_fish|0|6|
-|Arrowfish|arrowfish|0.011|500|
-|Magikarp|magikarp|0.004|200|
-|Grey Ghast|grey_ghast|0.004|200|
-|Chicken Fish|chicken_fish|0.004|200|
-|Nautilus Shell|nautilus_shell|0.004|200|
-|Lava Chicken Music Disc|lava_chicken_music_disc|0|25|
-|Tiny Blobfish|tiny_blobfish|0|2|
-|Fishstick|fishstick|0.005|250|
-|Elder Guardians|elder_guardian_2|0|20|
+|Tropical Fish|`tropical_fish`|0.115|5000|
+|Pufferfish|`pufferfish`|0.115|5000|
+|Raw Cod|`raw_cod`|0.115|5000|
+|Raw Salmon|`raw_salmon`|0.115|5000|
+|Cooked Cod|`cooked_cod`|0.057|2500|
+|Cooked Salmon|`cooked_salmon`|0.057|2500|
+|Salmon Spawn Egg|`salmon_spawn_egg`|0.019|850|
+|Cod Spawn Egg|`cod_spawn_egg`|0.019|850|
+|Tropical Fish Spawn Egg|`tropical_fish_spawn_egg`|0.019|850|
+|Pufferfish Spawn Egg|`pufferfish_spawn_egg`|0.019|850|
+|Tadpole|`tadpole`|0.019|850|
+|Silverfish|`silverfish`|0.019|850|
+|Bucket of Cod|`bucket_of_ocd`|0.019|850|
+|Fish with a Cool Hat|`fish_with_a_cool_cloth`|0.008|350|
+|Magic Fish|`magic_fish`|0|25|
+|Rod Fish|`rod_fish`|0.008|350|
+|Crawfish|`crawfish`|0.009|400|
+|Blue Crawfish|`blue_crawfish`|0.009|400|
+|White Crawfish|`white_crawfish`|0.009|400|
+|Curse of Craw|`curse_of_craw`|0.001|50|
+|Flying Fish|`flying_fish`|0.008|350|
+|Glow Squid|`glow_squid`|0.019|850|
+|Catfish|`catfish`|0.006|300|
+|Ocelotfish|`ocelotfish`|0.006|300|
+|:3 of craw|`colon_three_of_craw`|0|1|
+|Dolphin|`dolphin`|0.002|100|
+|Dogfish "shark"|`dogfish_shark`|0.003|150|
+|Squid|`squid`|0.01|450|
+|Guardian|`guardian`|0.004|200|
+|Phantom|`phantom`|0.008|350|
+|Foxfish|`foxfish`|0.008|350|
+|Elder Guardian|`elder_guardian`|0.004|200|
+|Frogfish|`frogfish`|0.001|50|
+|Parrotfish|`parrotfish`|0.004|200|
+|Cowfish fish|`cowfish_fish`|0.006|300|
+|Ghoti|`ghoti`|0|4|
+|Creeperfish|`creeperfish`|0.009|400|
+|Creeper|`creeper`|0.009|400|
+|Ember Tetra|`ember_tetra`|0.009|400|
+|Gold Fish|`gold_fish`|0.009|400|
+|Iron Fish|`iron_fish`|0.009|400|
+|String Fish|`string_fish`|0.005|250|
+|Stickbug|`stickbug`|0.001|50|
+|Stickfish|`stickfish`|0.005|250|
+|Heavy Core|`heavy_core`|0|5|
+|Heart of the Sea|`heart_of_the_sea`|0|2|
+|Stonefish|`stonefish`|0|1|
+|Rabbit's Spine Foot|`rabbits_spine_foot`|0.005|250|
+|Leech|`leech`|0.005|250|
+|Glow Worm|`glow_worm`|0.005|250|
+|Archerfish|`archerfish`|0.011|500|
+|Bucket of Axolotl|`bucket_of_axolotl`|0.013|600|
+|Lava Bucket|`lava_bucket`|0|20|
+|Tiny Fish Bowl|`tiny_fish_bowl`|0|12|
+|Flint and Steel|`flint_and_steel`|0|7|
+|Alice into the Looking Glass.|`alice_into_the_looking_glass`|0|8|
+|Magma Fish|`magma_fish`|0.001|50|
+|Sea Bass|`sea_bass`|0|15|
+|Carrotfish|`carrotfish`|0.002|100|
+|Golden Carrotfish|`golden_carrotfish`|0.002|100|
+|DiamondFish|`diamond_fish`|0|6|
+|Arrowfish|`arrowfish`|0.011|500|
+|Magikarp|`magikarp`|0.004|200|
+|Grey Ghast|`grey_ghast`|0.004|200|
+|Chicken Fish|`chicken_fish`|0.004|200|
+|Nautilus Shell|`nautilus_shell`|0.004|200|
+|Lava Chicken Music Disc|`lava_chicken_music_disc`|0|25|
+|Tiny Blobfish|`tiny_blobfish`|0|2|
+|Fishstick|`fishstick`|0.005|250|
+|Elder Guardians|`elder_guardian_2`|0|20|
+
 
 
 \* All `fish_with_a_cool_cloth` are the same item and have a "sub-probability"
