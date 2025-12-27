@@ -1,7 +1,10 @@
-## Probabilities
+# Probabilities
+
+## Probability Table
+A fish's **weight** will be what is written in the code and the **probability** is the calculated percentage
 
 | Fish Name | fish_tag | Probability(%) | Weight (int) |
-|-----------| :---     |     :----:     |    :----:    |
+|-----------| -------- |     :----:     |    :----:    |
 | Tropical Fish | `tropical_fish` | N/A | 5000 |
 | Pufferfish | `pufferfish` | N/A | 5000 |
 | Raw Cod | `raw_cod` | N/A | 5000 |
@@ -18,8 +21,8 @@
 | Bucket of Cod | `bucket_of_cod` | N/A | 850 |
 | Fish with a Cool Hat | `fish_with_a_cool_cloth` | N/A | 350* |
 | Fish with a Cool Chestplate | `fish_with_a_cool_cloth` | N/A | 350* |
-| Fish with a Cool Leggings | `fish_with_a_cool_cloth` | N/A | 350* |
-| Fish with a Cool Boots | `fish_with_a_cool_cloth` | N/A | 350* |
+| Fish with a Cool Pair of Pants | `fish_with_a_cool_cloth` | N/A | 350* |
+| Fish with a Cool Pair of Boots | `fish_with_a_cool_cloth` | N/A | 350* |
 | Magic Fish | `magic_fish` | N/A | 25 |
 | Rod Fish | `rod_fish` | N/A | 350 |
 | Crawfish | `crawfish` | N/A | 400 |
@@ -76,3 +79,13 @@
 | Tiny Blobfish | `tiny_blobfish` | N/A | 2 |
 | Fishstick | `fishstick` | N/A | 250 |
 | Elder Guardians | `elder_guardian_2` | N/A | 20 |
+
+\* All `fish_with_a_cool_cloth` are the same item and have a "sub-probability"
+
+### Tag: `fish_with_a_cool_cloth`
+| Fish Name | Chance Range | "Sub-Probability" (%) |
+| :---:     | :---:        | :---:       |
+| Fish with a Cool Pair of Boots | 0 - 41 | N/A |
+| Fish with a Cool Hat | 40 - 66 | N/A |
+| Fish with a Cool Pair of Pants | 65 - 86 | N/A |
+| Fish with a Cool Shirt | 85 - 101 | N/A |
