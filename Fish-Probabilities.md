@@ -16,7 +16,7 @@ A fish's **weight** will be what is written in the code and the **probability** 
 |Tadpole|`tadpole`|1.958|850|
 |Silverfish|`silverfish`|1.958|850|
 |Bucket of Cod|`bucket_of_ocd`|1.958|850|
-|Fish with a Cool Hat|`fish_with_a_cool_cloth`|0.806|350|
+|Fish with a Cool XXX|`fish_with_a_cool_cloth`|0.806|350*|
 |Magic Fish|`magic_fish`|0.057|25|
 |Rod Fish|`rod_fish`|0.806|350|
 |Crawfish|`crawfish`|0.921|400|
