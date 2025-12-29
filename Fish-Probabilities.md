@@ -74,9 +74,6 @@ A fish's **weight** will be what is written in the code and the **probability** 
 |Fishstick|`fishstick`|0.575|250|
 |Elder Guardians|`elder_guardian_2`|0.046|20|
 
-
-
-
 \* All `fish_with_a_cool_cloth` are the same item and have a "sub-probability"
 
 All probabilities above are rounded to the second significant figure (typically the hundredths place)
@@ -88,6 +85,8 @@ All probabilities above are rounded to the second significant figure (typically 
 | Fish with a Cool Hat | 40 - 66 | 25 |
 | Fish with a Cool Pair of Pants | 65 - 86 | 20 |
 | Fish with a Cool Shirt | 85 - 101 | 15 |
+
+There is a 0.1% chance that your "fish with a cool cloth" glows.
 
 
 # Rarity Titles
