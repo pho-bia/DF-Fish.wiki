@@ -3,78 +3,86 @@ A fish's **weight** will be what is written in the code and the **probability** 
 
 |Fish Name|fish_tag|Probability (%)|Weight (int)|
 |:--|:--|:---:|:---:|
-|Tropical Fish|`tropical_fish`|11.519|5000|
-|Pufferfish|`pufferfish`|11.519|5000|
-|Raw Cod|`raw_cod`|11.519|5000|
-|Raw Salmon|`raw_salmon`|11.519|5000|
-|Cooked Cod|`cooked_cod`|5.759|2500|
-|Cooked Salmon|`cooked_salmon`|5.759|2500|
-|Salmon Spawn Egg|`salmon_spawn_egg`|1.958|850|
-|Cod Spawn Egg|`cod_spawn_egg`|1.958|850|
-|Tropical Fish Spawn Egg|`tropical_fish_spawn_egg`|1.958|850|
-|Pufferfish Spawn Egg|`pufferfish_spawn_egg`|1.958|850|
-|Tadpole|`tadpole`|1.958|850|
-|Silverfish|`silverfish`|1.958|850|
-|Bucket of Cod|`bucket_of_ocd`|1.958|850|
-|Fish with a Cool XXX|`fish_with_a_cool_cloth`|0.806|350*|
-|Magic Fish|`magic_fish`|0.057|25|
-|Rod Fish|`rod_fish`|0.806|350|
-|Crawfish|`crawfish`|0.921|400|
-|Blue Crawfish|`blue_crawfish`|0.921|400|
-|White Crawfish|`white_crawfish`|0.921|400|
-|Curse of Craw|`curse_of_craw`|0.115|50|
-|Flying Fish|`flying_fish`|0.806|350|
-|Glow Squid|`glow_squid`|1.958|850|
-|Catfish|`catfish`|0.691|300|
-|Ocelotfish|`ocelotfish`|0.691|300|
+|Tropical Fish|`tropical_fish`|10.574|5000|
+|Pufferfish|`pufferfish`|10.574|5000|
+|Raw Cod|`raw_cod`|10.574|5000|
+|Raw Salmon|`raw_salmon`|10.574|5000|
+|Cooked Cod|`cooked_cod`|5.287|2500|
+|Cooked Salmon|`cooked_salmon`|5.287|2500|
+|Salmon Spawn Egg|`salmon_spawn_egg`|1.797|850|
+|Cod Spawn Egg|`cod_spawn_egg`|1.797|850|
+|Tropical Fish Spawn Egg|`tropical_fish_spawn_egg`|1.797|850|
+|Pufferfish Spawn Egg|`pufferfish_spawn_egg`|1.797|850|
+|Tadpole|`tadpole`|1.797|850|
+|Silverfish|`silverfish`|1.797|850|
+|Bordure Indented Banner Pattern|`bordure_indented_banner_pattern`|1.797|850|
+|Bucket of Cod|`bucket_of_ocd`|1.797|850|
+|Fish with a Cool XXX|`fish_with_a_cool_cloth`|0.74|350*|
+|Magic Fish|`magic_fish`|0.052|25|
+|Rod Fish|`rod_fish`|0.74|350|
+|Crawfish|`crawfish`|0.845|400|
+|Blue Crawfish|`blue_crawfish`|0.845|400|
+|White Crawfish|`white_crawfish`|0.845|400|
+|Curse of Craw|`curse_of_craw`|0.105|50|
+|Flying Fish|`flying_fish`|0.74|350|
+|Glow Squid|`glow_squid`|1.797|850|
+|Catfish|`catfish`|0.634|300|
+|Ocelotfish|`ocelotfish`|0.634|300|
 |:3 of craw|`colon_three_of_craw`|0.002|1|
-|Dolphin|`dolphin`|0.23|100|
-|Dogfish "shark"|`dogfish_shark`|0.345|150|
-|Squid|`squid`|1.036|450|
-|Guardian|`guardian`|0.46|200|
-|Phantom|`phantom`|0.806|350|
-|Foxfish|`foxfish`|0.806|350|
-|Elder Guardian|`elder_guardian`|0.46|200|
-|Frogfish|`frogfish`|0.115|50|
-|Parrotfish|`parrotfish`|0.46|200|
-|Cowfish fish|`cowfish_fish`|0.691|300|
-|Ghoti|`ghoti`|0.009|4|
-|Creeperfish|`creeperfish`|0.921|400|
-|Creeper|`creeper`|0.921|400|
-|Ember Tetra|`ember_tetra`|0.921|400|
-|Gold Fish|`gold_fish`|0.921|400|
-|Iron Fish|`iron_fish`|0.921|400|
-|String Fish|`string_fish`|0.575|250|
-|Stickbug|`stickbug`|0.115|50|
-|Stickfish|`stickfish`|0.575|250|
-|Heavy Core|`heavy_core`|0.011|5|
+|Dolphin|`dolphin`|0.211|100|
+|Dogfish "shark"|`dogfish_shark`|0.317|150|
+|Squid|`squid`|0.951|450|
+|Guardian|`guardian`|0.422|200|
+|Phantom|`phantom`|0.74|350|
+|Foxfish|`foxfish`|0.74|350|
+|Elder Guardian|`elder_guardian`|0.422|200|
+|Frogfish|`frogfish`|0.105|50|
+|Parrotfish|`parrotfish`|0.422|200|
+|Cowfish fish|`cowfish_fish`|0.634|300|
+|Ghoti|`ghoti`|0.008|4|
+|Creeperfish|`creeperfish`|0.845|400|
+|Creeper|`creeper`|0.845|400|
+|Ember Tetra|`ember_tetra`|0.845|400|
+|Gold Fish|`gold_fish`|0.845|400|
+|Iron Fish|`iron_fish`|0.845|400|
+|String Fish|`string_fish`|0.528|250|
+|Stickbug|`stickbug`|0.105|50|
+|Stickfish|`stickfish`|0.528|250|
+|Heavy Core|`heavy_core`|0.01|5|
 |Heart of the Sea|`heart_of_the_sea`|0.004|2|
 |Stonefish|`stonefish`|0.002|1|
-|Rabbit's Spine Foot|`rabbits_spine_foot`|0.575|250|
-|Leech|`leech`|0.575|250|
-|Glow Worm|`glow_worm`|0.575|250|
-|Archerfish|`archerfish`|1.151|500|
-|Bucket of Axolotl|`bucket_of_axolotl`|1.382|600|
-|Lava Bucket|`lava_bucket`|0.046|20|
-|Tiny Fish Bowl|`tiny_fish_bowl`|0.027|12|
-|Flint and Steel|`flint_and_steel`|0.016|7|
-|Alice into the Looking Glass.|`alice_into_the_looking_glass`|0.018|8|
-|Magma Fish|`magma_fish`|0.115|50|
-|Sea Bass|`sea_bass`|0.034|15|
-|Carrotfish|`carrotfish`|0.23|100|
-|Golden Carrotfish|`golden_carrotfish`|0.23|100|
-|DiamondFish|`diamond_fish`|0.013|6|
-|Arrowfish|`arrowfish`|1.151|500|
-|Magikarp|`magikarp`|0.46|200|
-|Grey Ghast|`grey_ghast`|0.46|200|
-|Chicken Fish|`chicken_fish`|0.46|200|
-|Nautilus Shell|`nautilus_shell`|0.46|200|
-|Lava Chicken Music Disc|`lava_chicken_music_disc`|0.057|25|
+|Rabbit's Spine Foot|`rabbits_spine_foot`|0.528|250|
+|Leech|`leech`|0.528|250|
+|Sleep Fish|`sleep_fish`|0.845|400**|
+|Glow Worm|`glow_worm`|0.528|250|
+|Archerfish|`archerfish`|1.057|500|
+|Bucket of Axolotl|`bucket_of_axolotl`|1.268|600|
+|Lava Bucket|`lava_bucket`|0.042|20|
+|Tiny Fish Bowl|`tiny_fish_bowl`|0.025|12|
+|Flint and Steel|`flint_and_steel`|0.014|7|
+|Alice into the Looking Glass.|`alice_into_the_looking_glass`|0.016|8|
+|Magma Fish|`magma_fish`|0.105|50|
+|Sea Bass|`sea_bass`|0.031|15|
+|Carrotfish|`carrotfish`|0.211|100|
+|Golden Carrotfish|`golden_carrotfish`|0.211|100|
+|DiamondFish|`diamond_fish`|0.012|6|
+|Arrowfish|`arrowfish`|1.057|500|
+|Magikarp|`magikarp`|0.422|200|
+|Grey Ghast|`grey_ghast`|0.422|200|
+|Chicken Fish|`chicken_fish`|0.422|200|
+|Nautilus Shell|`nautilus_shell`|0.422|200|
+|Lava Chicken Music Disc|`lava_chicken_music_disc`|0.052|25|
 |Tiny Blobfish|`tiny_blobfish`|0.004|2|
-|Fishstick|`fishstick`|0.575|250|
-|Elder Guardians|`elder_guardian_2`|0.046|20|
+|Fishstick|`fishstick`|0.528|250|
+|Elder Guardians|`elder_guardian_2`|0.042|20|
+|Blue Minnow|`blue_minnow`|1.797|850|
+|Yellow Minnow|`yellow_minnow`|1.797|850|
+|Green Minnow|`green_minnow`|1.797|850|
+|Blue Egg|`blue_egg`|0.002|1|
+|Item Doesn't Exist|`error`|0.169|80|
 
 \* All `fish_with_a_cool_cloth` are the same item and have a "sub-probability"
+\** Sleep fish have equal chance of being any color, an overriding 1% chance that they're bedrock, and a 1% chance they glow
 
 All probabilities above are rounded to the second significant figure (typically the hundredths place)
 
